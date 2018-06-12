@@ -6,6 +6,8 @@ Why shouldn't the same philosophy apply to foliage _in_ Citybound? My aspiration
 
 Foliage necessitates the existence of an _Environment Simulation_, à la climate, biomes, seasons, weather etc.
 
+See by [fork of Citybound](https://github.com/chances/citybound/tree/foliage) for soon-to-come implementation.
+
 #### Climate Questions
 - Should a city exist in a single climate?
 - Should a city exist in a single or multiple biomes?
