@@ -37,6 +37,7 @@ Factors contributing to a plant's health:
 ##### Questions
 - What kinds fo air pollution is bad for plants?
 - Does humidity affect plants? Doesn't high humidity promote the growth of fungi?
+- How do Cacti fit in?
 
 #### _Agriculture_/_Crops_ are Foliage
 
