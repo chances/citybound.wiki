@@ -20,6 +20,28 @@ Foliage necessitates the existence of an _Environment Simulation_, à la climate
 
 From a city's _Climate_ emerges its _Biome_. (See Wikipedia's list of [biome classifications](https://en.wikipedia.org/wiki/Biome#Classifications).) From the current **_Season_** and **_Weather_** emerges **_Plant Health_** and the visual representation of foliage. (i.e. Deciduous vs. Evergreen plants, dying plants in a drought, super-green and lush plants in a rainforest, etc.)
 
+#### Plant Health
+
+Factors contributing to a plant's health:
+- Food/Soil Health
+  - Soil health, i.e. Nutrients and Fertilizers
+  - Pollution levels (Water, Ground, & Air)
+  - Water availability and quality
+    - Climate's propensity to keep the soil wet (e.g. wetter in rainforests)
+    - Ground water
+    - _Water Pollution_
+  - _Air Pollution_
+    - Air pollution may not be a detriment to a plant's health if that pollution contains a lot of carbon dioxide
+- Available sunlight
+  - Neighboring plants, "Crowdedness" in three dimensions
+  - Groundcover likes shade
+  - Trees like lone canopies and to be farther part from each other (See Tree Spacing in [Research section](https://github.com/chances/citybound/wiki#research))
+- Heat
+
+##### Questions
+- What kinds fo air pollution is bad for plants?
+- Does humidity affect plants? Doesn't high humidity promote the growth of fungi?
+
 #### _Agriculture_/_Crops_ are Foliage
 
 A crop's health shall be a function of its plant's health. So, for example, if a particular Summer season is so hot as to cause a drought and the city's water supply is taxed then a crop's health may degrade due to a lack of water. This could cause a crop to fail which lowers the agricultural supply of crops to the city's industry. A lowered supply of enough crops could cause certain food shortages.
@@ -96,6 +118,8 @@ Use varying shades of brown and green in the same and for different trees to giv
 
 ### Research
 - [Plantae kingdom](https://en.wikipedia.org/wiki/Plant) (Wikipedia)
+- [Stoma](https://en.wikipedia.org/wiki/Stoma) (Wikipedia) - Plants "breathe" gases (CO2 and Oxygen) through stomata
+- [Tree Spacing](http://hort.ifas.ufl.edu/woody/spacing.shtml) (University of Florida: Institute of Food and Agricultural Sciences, Environmental Horticulture - Urban planning)
 - [Simulated growth of plants](https://en.wikipedia.org/wiki/Simulated_growth_of_plants) (Wikipedia)
   - Includes references to many extant software solutions to model plant growth
 - [L-system branching](http://www.mizuno.org/applet/branching/)
