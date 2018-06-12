@@ -108,6 +108,7 @@ Use varying shades of brown and green in the same and for different trees to giv
 #### Questions
 - What other types of plants?
 - Should we model most of the [Kingdom of Plantae](https://en.wikipedia.org/wiki/Plant)? 💥
+- Can a natural bush become a manicured bush?
 
 ### Ideas
 - Transplanting significant plants at the Mayor's discretion, i.e. _Zone Restrictions_
