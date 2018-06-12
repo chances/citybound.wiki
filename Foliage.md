@@ -29,7 +29,7 @@ Factors contributing to a plant's health:
 - Available sunlight
   - Neighboring plants, "Crowdedness" in three dimensions
   - Groundcover likes shade
-  - Trees like lone canopies and to be farther part from each other (See Tree Spacing in [Research section](https://github.com/chances/citybound/wiki#research))
+  - Trees like lone canopies and to be farther part from each other (See Tree Spacing in [Research section](https://github.com/chances/citybound/wiki/Foliage#research))
 - Heat
 
 ##### Questions
