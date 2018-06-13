@@ -1,12 +1,16 @@
 > A city breathes, ... a city evolves, a city grows.
 
-(From the [Citybound homepage](http://cityboundsim.com/).)
+([Citybound homepage](http://cityboundsim.com/).)
 
-Why shouldn't the same philosophy apply to foliage _in_ Citybound? My aspiration is to model all in-game foliage procedurally. When a new game starts a city environment has been pre-planted with foliage. The player will build on, over, and around this extant foliage. New foliage may be planted and/or uprooted when the player's zones undergo construction and modification. In effect the foliage of a city quite literally **_breathes_**, **_evolves_**, and **_grows_**.
+Why shouldn't the same philosophy apply to foliage in Citybound?
+
+Deciduous and evergreen plants exhibit different lifecycles. Some plants die in a drought. Agriculture is built off the backs of plants. Plants in a rainforest are super-green and lush. There's a myriad of diversity, both natural and artificial, in the plant kingdom. Citybound should reflect that fact.
+
+My aspiration is to model all in-game foliage procedurally. When a new game starts a city environment has been pre-planted with foliage. The player will build on, over, and around this extant foliage. New foliage may be planted and/or uprooted when the player's zones undergo construction and modification. In effect the foliage of a city quite literally **_breathes_**, **_evolves_**, and **_grows_**.
 
 Foliage necessitates the existence of an _Environment Simulation_, à la climate, biomes, seasons, weather etc.
 
-See by [fork of Citybound](https://github.com/chances/citybound/tree/foliage) for soon-to-come implementation.
+See my [fork of Citybound](https://github.com/chances/citybound/tree/foliage) for a forthcoming implementation.
 
 #### Climate Questions
 - Should a city exist in a single climate?
@@ -14,15 +18,21 @@ See by [fork of Citybound](https://github.com/chances/citybound/tree/foliage) fo
 
 ## Foliage as an Emergent System in a City
 
-From a city's _Climate_ emerges its _Biome_. (See Wikipedia's list of [biome classifications](https://en.wikipedia.org/wiki/Biome#Classifications).) From the current **_Season_** and **_Weather_** emerges **_Plant Health_** and the visual representation of foliage. (i.e. Deciduous vs. Evergreen plants, dying plants in a drought, super-green and lush plants in a rainforest, etc.)
+From a city's _Climate_ emerges its _Biome_. From the current **_Season_** and **_Weather_** emerges **_Plant Health_** and the visual representation of foliage.
 
-Plants **_Grow_**, become dormant (**_Dormancy_**), reproduce (**_Reproduction_**), and die (**_Death_**).
+Plants [grow](https://github.com/chances/citybound/wiki/Foliage#growth), [become dormant](https://github.com/chances/citybound/wiki/Foliage#dormancy), [reproduce](https://github.com/chances/citybound/wiki/Foliage#reproduction), and [die](https://github.com/chances/citybound/wiki/Foliage#death).
+
+See Wikipedia's lists of [biome classifications](https://en.wikipedia.org/wiki/Biome#Classifications).
+
+### **_Agriculture_**/**_Crops_** are Foliage
+
+A crop's health shall be a function of its plant's health. So, for example, if a particular Summer season is so hot as to cause a drought and the city's water supply is taxed then a crop's health may degrade due to a lack of water. This could cause a crop to fail which lowers the agricultural supply of crops to the city's industry. A lowered supply of enough crops could cause certain food shortages.
 
 ### Plant Types
 
 - Evergreen
-- Annual
 - Deciduous
+- Annual (e.g. Tulips and Crops)
 
 ### Plant Health
 
@@ -109,21 +119,19 @@ A dead plant is still extant but may cause problems for the city; dry wood may s
 - How long before an unhealthy plant dies?
 - Should plants be subject to disease? (e.g. fungus or parasites)
 
-### _Agriculture_/_Crops_ are Foliage
-
-A crop's health shall be a function of its plant's health. So, for example, if a particular Summer season is so hot as to cause a drought and the city's water supply is taxed then a crop's health may degrade due to a lack of water. This could cause a crop to fail which lowers the agricultural supply of crops to the city's industry. A lowered supply of enough crops could cause certain food shortages.
-
 ## Planting Foliage
 
-Roads sketching with specified green medians or green strips next to sidewalks shall plant foliage.
+Roads sketching with specified green medians or green strips next to sidewalks shall automatically plant foliage.
 - Let the player decide on mixtures of trees, shrubs and bushes, flowers, etc.
 
-These zone types plant foliage for the player:
-- Agricultural (plants are seasonal)
+These zone types plant foliage automatically for the player:
+- Agricultural (plants are annual/seasonal)
 - Residential
 - Offices
 - Parks and Plazas
   - Parks can make use of existing foliage
+
+Zones have user-configurable properties for green space allotments and plant types.
 
 ## Uprooting Foliage
 
@@ -150,7 +158,7 @@ Uprooted foliage may be transplanted to a city's Parks or to other empty green s
 - Leaves and stems are green (also duh 😝)
 - Flowers vary in color, but are usually the same color in one plant
 
-Use varying shades of brown and green in the same and for different trees to give the city some visual panache.
+Use varying shades of brown and green in the same and for different plants to give the city some visual panache.
 
 ### Trees
 - Trunks
@@ -160,10 +168,11 @@ Use varying shades of brown and green in the same and for different trees to giv
 ### Bushes
 - Branches
 - Leaves
-- "Bushiness" factor?
+- "Bushy-ness" factor (i.e. How voluptuous is this bush?)
 - Shapes
   - Circular/Spherical
   - Ovular (Ovular-prism?)
+  - Organic irregularities
   - Manicured
     - **These cost money from the owner! (public or private)**
 
@@ -184,6 +193,7 @@ Use varying shades of brown and green in the same and for different trees to giv
   - Policies in place city-wide and zone-specific that govern when and how plants are destroyed or transplanted
 
 ## Research
+- [Biome Classifications](https://en.wikipedia.org/wiki/Biome#Classifications) (Wikipedia)
 - [Plantae kingdom](https://en.wikipedia.org/wiki/Plant) (Wikipedia)
 - [Stoma](https://en.wikipedia.org/wiki/Stoma) (Wikipedia) - Plants "breathe" gases (CO2 and Oxygen) through stomata
 - [Seedling](https://en.wikipedia.org/wiki/Seedling) (Wikipedia)
