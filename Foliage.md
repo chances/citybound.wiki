@@ -6,7 +6,7 @@ Why shouldn't the same philosophy apply to foliage in Citybound?
 
 Deciduous and evergreen plants exhibit different lifecycles. Some plants die in a drought. Agriculture is built off the backs of plants. Plants in a rainforest are super-green and lush. There's a myriad of diversity, both natural and artificial, in the plant kingdom. Citybound should reflect that fact.
 
-My aspiration is to model all in-game foliage procedurally. When a new game starts the city will have been pre-planted with foliage. The player will build on, over, and around this extant foliage. Foliage may be planted or uprooted as the player's zones their city. In effect the foliage of a city literally **_breathes_**, **_evolves_**, and **_grows_**.
+My aspiration is to model all in-game foliage procedurally. When a new game starts the city will have been pre-planted with foliage. The player will build on, over, and around this extant foliage. Foliage may be planted or uprooted as the player zones their city. In effect the foliage of a city literally **_breathes_**, **_evolves_**, and **_grows_**.
 
 Foliage necessitates the existence of an _Environment Simulation_, à la climate, biomes, seasons, weather etc.
 
@@ -113,7 +113,7 @@ Plants that have been unhealthy for a long time start dying. This process is vis
 A dead plant is still extant but may cause problems for the city; dry wood may start fires if struck by lightning, dead trees may fall on structures, and other disasters.
 
 **Questions**
-- What kinds fo air pollution is bad for plants?
+- What kinds of air pollution is bad for plants?
 - Does humidity affect plants? Doesn't high humidity promote the growth of fungi?
 - How do Cacti fit in?
 - How long before an unhealthy plant dies?
@@ -161,12 +161,13 @@ Uprooted foliage may be transplanted to a city's Parks or to other empty green s
 Use varying shades of brown and green in the same and for different plants to give the city some visual panache.
 
 ### Trees
-- Trunks
-- Branches
+- Woody Trunks
+- Woody Branches
+- Stems
 - Leaves
 
 ### Bushes
-- Branches
+- Stems
 - Leaves
 - "Bushy-ness" factor (i.e. How voluptuous is this bush?)
 - Shapes
@@ -175,6 +176,10 @@ Use varying shades of brown and green in the same and for different plants to gi
   - Organic irregularities
   - Manicured
     - **These cost money from the owner! (public or private)**
+
+#### Shrubs
+
+Shrubs are bushes with Woody Branches and are usually smaller than a tree. Shrubs also have thicker foliage than that of a Bush.
 
 ### Flowers
 - Stems
