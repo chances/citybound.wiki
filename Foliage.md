@@ -6,7 +6,7 @@ Why shouldn't the same philosophy apply to foliage in Citybound?
 
 Deciduous and evergreen plants exhibit different lifecycles. Some plants die in a drought. Agriculture is built off the backs of plants. Plants in a rainforest are super-green and lush. There's a myriad of diversity, both natural and artificial, in the plant kingdom. Citybound should reflect that fact.
 
-My aspiration is to model all in-game foliage procedurally. When a new game starts a city environment has been pre-planted with foliage. The player will build on, over, and around this extant foliage. New foliage may be planted and/or uprooted when the player's zones undergo construction and modification. In effect the foliage of a city quite literally **_breathes_**, **_evolves_**, and **_grows_**.
+My aspiration is to model all in-game foliage procedurally. When a new game starts the city will have been pre-planted with foliage. The player will build on, over, and around this extant foliage. Foliage may be planted or uprooted as the player's zones their city. In effect the foliage of a city literally **_breathes_**, **_evolves_**, and **_grows_**.
 
 Foliage necessitates the existence of an _Environment Simulation_, à la climate, biomes, seasons, weather etc.
 
