@@ -68,7 +68,7 @@ Factors contributing to a plant's health:
 
 1. _**Reproduction**_
 2. Growth (Primary and [secondary](https://en.wikipedia.org/wiki/Secondary_growth))
-3. Dormancy (Only in deciduous plants)
+3. [Dormancy](https://github.com/chances/citybound/wiki/Foliage#dormancy) (Only in deciduous plants)
 
 Each stage of growth is distinct, especially visually; growing plants have different heights, shapes, and colors.
 
@@ -165,6 +165,50 @@ Use varying shades of brown and green in the same and for different plants to gi
 - Woody Branches
 - Stems
 - Leaves
+
+#### Evergreens
+
+Evergreen trees do not have a [Dormancy](https://github.com/chances/citybound/wiki/Foliage#dormancy) cycle.
+
+##### Conifers
+
+Cone-bearing trees usually with pine needles.
+
+##### Broadleaf
+
+See [12 Broadleaf Evergreen Street Trees](https://www.portlandoregon.gov/parks/article/514100) for a list of broadleaf evergreen trees.
+
+#### Growth Stages L-System
+
+1. Seed
+  - Begins as a lone seed, usually dried
+2. Germination
+  - `Seed -> Sprout`
+  - Germinates after planting with adequate water, food, and maximum distance to surface
+3. Sprout
+  - `1. Sprout -> Root [ Seedling-Whip ] 2. Sprout -> Root [ Seedling-Dicot ]`
+  - Becomes a rooted seedling when sprout breaks through soil's surface
+  - If the plant is a dicot then the seedling will have two leaves, otherwise it's a whip
+4. Seedling
+  - `Root [ Seedling-Whip ] -> [Root Root] Branch-Root [ Trunk [ Branch-Green [ Stem [ Leaf ] Shoot Stem [ Leaf ] ] Branch-Green [ Stem [ Leaf ] Shoot Stem [ Leaf ] ] ] ]`
+  - Becomes a Sapling
+5. Sapling
+  - **TODO:** L-System Productions
+  - Branching root structure
+  - Smooth bark on a woody trunk
+  - "Symmetric" green branches
+  - "Symmetric" stems with leaves surrounding green shoots
+6. Primary growth
+  - **TODO:** L-System Productions
+  - More root branches
+  - Rough bark trunk
+  - Less rough bark branches
+  - Green branches, stems, shoots, and leaves
+7. Adult Lifecycle
+  - **TODO:** L-System Productions
+  - Reproductive leaf nodes
+
+See [Lifecycle of a Tree](https://www.woodlandtrust.org.uk/blog/2017/06/life-cycle-of-a-tree/).
 
 ### Bushes
 - Stems
