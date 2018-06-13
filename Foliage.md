@@ -26,7 +26,7 @@ See Wikipedia's lists of [biome classifications](https://en.wikipedia.org/wiki/B
 
 ### **_Agriculture_**/**_Crops_** are Foliage
 
-A crop's health shall be a function of its plant's health. So, for example, if a particular Summer season is so hot as to cause a drought and the city's water supply is taxed then a crop's health may degrade due to a lack of water. This could cause a crop to fail which lowers the agricultural supply of crops to the city's industry. A lowered supply of enough crops could cause certain food shortages.
+A crop's health is a function of its plants' health. So, for example, if a particular Summer season is so hot as to cause a drought and the city's water supply is taxed then a crop's health may degrade due to a lack of water. This could cause a crop to fail which lowers the agricultural supply of crops to the city's industry. A lowered supply of enough crops could cause certain food shortages.
 
 ### Plant Types
 
