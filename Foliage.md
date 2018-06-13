@@ -16,7 +16,7 @@ See my [fork of Citybound](https://github.com/chances/citybound/tree/foliage) fo
 - Should a city exist in a single climate?
 - Should a city exist in a single or multiple biomes?
 
-## Foliage as an Emergent System in a City
+## Foliage as an Emergent System
 
 From a city's _Climate_ emerges its _Biome_. From the current **_Season_** and **_Weather_** emerges **_Plant Health_** and the visual representation of foliage.
 
